@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You, My Love ❤️</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ==================== BACKGROUND COLLAGE ==================== -->
+    <!-- Animated collage that cycles through images with crossfade -->
+    <div class="collage-container" id="collageContainer" aria-hidden="true">
+        <div class="collage-layer" id="collageLayer1"></div>
+        <div class="collage-layer" id="collageLayer2"></div>
+        <div class="collage-overlay"></div>
+    </div>
+
+    <!-- ==================== FLOATING HEARTS ==================== -->
+    <div class="floating-hearts" aria-hidden="true">
+        <span class="heart" style="--delay: 0s; --left: 10%;">❤️</span>
+        <span class="heart" style="--delay: 2s; --left: 20%;">💕</span>
+        <span class="heart" style="--delay: 4s; --left: 35%;">💗</span>
+        <span class="heart" style="--delay: 1s; --left: 50%;">❤️</span>
+        <span class="heart" style="--delay: 3s; --left: 65%;">💕</span>
+        <span class="heart" style="--delay: 5s; --left: 80%;">💗</span>
+        <span class="heart" style="--delay: 2.5s; --left: 90%;">❤️</span>
+        <span class="heart" style="--delay: 0.5s; --left: 5%;">💘</span>
+        <span class="heart" style="--delay: 3.5s; --left: 75%;">💖</span>
+        <span class="heart" style="--delay: 1.5s; --left: 45%;">💝</span>
+    </div>
+
+    <!-- ==================== TWINKLING PARTICLES ==================== -->
+    <div class="particles" aria-hidden="true">
+        <span class="particle" style="--delay: 0s; --x: 15%; --y: 20%;"></span>
+        <span class="particle" style="--delay: 1s; --x: 25%; --y: 60%;"></span>
+        <span class="particle" style="--delay: 2s; --x: 40%; --y: 30%;"></span>
+        <span class="particle" style="--delay: 0.5s; --x: 55%; --y: 70%;"></span>
+        <span class="particle" style="--delay: 1.5s; --x: 70%; --y: 25%;"></span>
+        <span class="particle" style="--delay: 2.5s; --x: 85%; --y: 55%;"></span>
+        <span class="particle" style="--delay: 0.8s; --x: 10%; --y: 80%;"></span>
+        <span class="particle" style="--delay: 1.8s; --x: 90%; --y: 40%;"></span>
+        <span class="particle" style="--delay: 3s; --x: 30%; --y: 85%;"></span>
+        <span class="particle" style="--delay: 2.2s; --x: 60%; --y: 15%;"></span>
+        <span class="particle" style="--delay: 0.3s; --x: 75%; --y: 90%;"></span>
+        <span class="particle" style="--delay: 1.2s; --x: 50%; --y: 45%;"></span>
+    </div>
+
+    <!-- ==================== MAIN CONTENT ==================== -->
+    <main class="main-content">
+        
+        <!-- HERO SECTION -->
+        <section class="hero fade-in-section" id="hero">
+            <h1 class="hero-title">
+                <span class="title-line">Hi my love ❤️</span>
+                <span class="title-line">You've been invited 💌</span>
+            </h1>
+            <p class="hero-subtitle">
+                Before I ask you something… I want you to know how grateful I am for us. 
+                I made this little page for you… because some questions deserve more than a text.
+            </p>
+            <div class="scroll-indicator" aria-label="Scroll down">
+                <span class="scroll-arrow">↓</span>
+            </div>
+        </section>
+
+        <!-- MEANING SECTION -->
+        <section class="meaning-section fade-in-section" id="meaning">
+            <div class="section-content">
+                <p class="meaning-text">
+                    To me, asking you to be my Valentine isn't just about the date. 
+                    It's me choosing you — on purpose — and celebrating the love we've built, 
+                    the friendship underneath it, and the future we're still writing.
+                </p>
+            </div>
+        </section>
+
+        <!-- MEMORY STRIP (Photo Slideshow) -->
+        <section class="memory-strip fade-in-section" id="memories">
+            <div class="memory-slideshow">
+                <p class="memory-slideshow-title">Our Memories 💕</p>
+                <div class="memory-strip-container">
+                    <div class="slideshow-track" id="slideshowTrack">
+                        <div class="memory-thumb" data-img-index="0" tabindex="0" role="button" aria-label="View memory 1">
+                            <img src="IMG_0212.jpg" alt="Us - memory 1" loading="lazy">
+                        </div>
+                        <div class="memory-thumb" data-img-index="1" tabindex="0" role="button" aria-label="View memory 2">
+                            <img src="IMG_1367.jpg" alt="Us - memory 2" loading="lazy">
+                        </div>
+                        <div class="memory-thumb" data-img-index="2" tabindex="0" role="button" aria-label="View memory 3">
+                            <img src="IMG_1672.jpg" alt="Us - memory 3" loading="lazy">
+                        </div>
+                        <div class="memory-thumb" data-img-index="3" tabindex="0" role="button" aria-label="View memory 4">
+                            <img src="IMG_2096.jpg" alt="Us - memory 4" loading="lazy">
+                        </div>
+                        <div class="memory-thumb" data-img-index="4" tabindex="0" role="button" aria-label="View memory 5">
+                            <img src="IMG_3166.jpg" alt="Us - memory 5" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+                <nav class="slideshow-nav" aria-label="Slideshow navigation">
+                    <button class="slideshow-btn" id="slidePrev" aria-label="Previous photo">❮</button>
+                    <div class="slideshow-dots" id="slideshowDots"></div>
+                    <button class="slideshow-btn" id="slideNext" aria-label="Next photo">❯</button>
+                </nav>
+            </div>
+        </section>
+
+        <!-- ANNIVERSARY SECTION -->
+        <section class="anniversary-section fade-in-section" id="anniversary">
+            <div class="section-content">
+                <h2 class="section-title">Two years of us</h2>
+                <p class="anniversary-text">
+                    Two years ago, we started something I never want to take for granted.
+                </p>
+            </div>
+        </section>
+
+        <!-- MAIN QUESTION SECTION -->
+        <section class="question-section fade-in-section" id="question">
+            <div class="section-content">
+                <h2 class="question-heading">Will you be my Valentine?</h2>
+                
+                <div class="choice-buttons" id="choiceButtons">
+                    <button class="btn btn-primary yes-btn" data-answer="yes" type="button">
+                        Yes ❤️
+                    </button>
+                    <button class="btn btn-primary yes-btn" data-answer="yes" type="button">
+                        Yes, of course 💘
+                    </button>
+                    <button class="btn btn-primary yes-btn" data-answer="yes" type="button">
+                        Absolutely 😘
+                    </button>
+                    <button class="btn btn-secondary think-btn" data-answer="think" type="button">
+                        Let me think 🙈
+                    </button>
+                </div>
+
+                <!-- Message for "Let me think" -->
+                <div class="think-message hidden" id="thinkMessage">
+                    <p>Take your time, my love. I'll be right here. 💕</p>
+                </div>
+
+                <!-- Hearts burst celebration container -->
+                <div class="celebration-container hidden" id="celebrationContainer" aria-hidden="true"></div>
+            </div>
+        </section>
+
+        <!-- REFLECTION FORM SECTION -->
+        <section class="form-section hidden" id="formSection">
+            <div class="section-content">
+                <h2 class="form-title">I'd love to know... 💭</h2>
+                
+                <form 
+                    id="valentineForm" 
+                    method="POST" 
+                    action="https://formspree.io/f/xvzbkvgg"
+                    class="valentine-form"
+                >
+                    <!-- Question 1 -->
+                    <div class="form-group">
+                        <label for="feeling">
+                            Right now, going into Valentine's Day (and our anniversary), how are you feeling?
+                            <span class="required">*</span>
+                        </label>
+                        <textarea 
+                            id="feeling" 
+                            name="feeling" 
+                            rows="3" 
+                            required
+                            placeholder="Tell me what's on your heart..."
+                        ></textarea>
+                    </div>
+
+                    <!-- Question 2 -->
+                    <div class="form-group">
+                        <label for="ideal_vibe">
+                            What would you love this day to feel like for you — no pressure, just your ideal vibe?
+                            <span class="required">*</span>
+                        </label>
+                        <textarea 
+                            id="ideal_vibe" 
+                            name="ideal_vibe" 
+                            rows="3" 
+                            required
+                            placeholder="Describe your perfect Valentine's Day..."
+                        ></textarea>
+                    </div>
+
+                    <!-- Question 3 -->
+                    <div class="form-group">
+                        <label for="replay_moment">
+                            What's one moment from our last two years that you keep replaying in your heart?
+                            <span class="required">*</span>
+                        </label>
+                        <textarea 
+                            id="replay_moment" 
+                            name="replay_moment" 
+                            rows="3" 
+                            required
+                            placeholder="That one memory that makes you smile..."
+                        ></textarea>
+                    </div>
+
+                    <!-- Question 4 -->
+                    <div class="form-group">
+                        <label for="want_more">
+                            What's one thing you want more of in our relationship this year?
+                            <span class="required">*</span>
+                        </label>
+                        <textarea 
+                            id="want_more" 
+                            name="want_more" 
+                            rows="3" 
+                            required
+                            placeholder="I want to give you more of..."
+                        ></textarea>
+                    </div>
+
+                    <!-- Question 5 -->
+                    <div class="form-group">
+                        <label for="wish">
+                            If you could make one wish for 'us' going forward, what would it be?
+                            <span class="required">*</span>
+                        </label>
+                        <textarea 
+                            id="wish" 
+                            name="wish" 
+                            rows="3" 
+                            required
+                            placeholder="Our wish together..."
+                        ></textarea>
+                    </div>
+
+                    <!-- Optional field -->
+                    <div class="form-group">
+                        <label for="anything_else">
+                            Anything else you want to tell me?
+                            <span class="optional">(optional)</span>
+                        </label>
+                        <textarea 
+                            id="anything_else" 
+                            name="anything_else" 
+                            rows="3"
+                            placeholder="Your heart is safe here..."
+                        ></textarea>
+                    </div>
+
+                    <!-- Submission note -->
+                    <p class="form-note">
+                        This will email your answers to me. No one else sees it. It's just for my heart. 💌
+                    </p>
+
+                    <!-- Error message (hidden by default) -->
+                    <div class="form-error hidden" id="formError">
+                        <p>Something went wrong. Please try again, my love. 💔</p>
+                    </div>
+
+                    <!-- Submit button -->
+                    <button type="submit" class="btn btn-submit" id="submitBtn">
+                        <span class="btn-text">Deliver my love letter 💌</span>
+                        <span class="btn-loading hidden">Sending with love...</span>
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <!-- SUCCESS SECTION -->
+        <section class="success-section hidden" id="successSection">
+            <div class="section-content">
+                <div class="success-message">
+                    <span class="success-icon">💕</span>
+                    <h2>Got it.</h2>
+                    <p>I'm smiling already.</p>
+                    <p class="love-note">I love you.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <p>Made with all my love, for you 💝</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <!-- LIGHTBOX MODAL -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+        <div class="lightbox-content">
+            <button class="lightbox-close" id="lightboxClose" aria-label="Close">×</button>
+            <img class="lightbox-img" id="lightboxImg" src="" alt="Memory photo">
+            <nav class="lightbox-nav" aria-label="Lightbox navigation">
+                <button class="lightbox-btn" id="lightboxPrev" aria-label="Previous photo">❮</button>
+                <button class="lightbox-btn" id="lightboxNext" aria-label="Next photo">❯</button>
+            </nav>
+            <p class="lightbox-counter" id="lightboxCounter"></p>
+        </div>
+    </div>
+</body>
+</html>
